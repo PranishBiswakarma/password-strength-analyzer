@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Password Strength Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Password Strength Analyzer</h1>
+    <input
+      type="password"
+      id="passwordInput"
+      placeholder="Enter your password"
+      autocomplete="off"
+    />
+    <span id="strengthLabel">Strength: </span>
+    <div id="strengthBar">
+      <div id="strengthFill"></div>
+    </div>
+    <div id="strengthMessage"></div>
+    <ul id="criteria">
+      <li id="criteria-length">At least 8 characters</li>
+      <li id="criteria-upper">Contains uppercase letter</li>
+      <li id="criteria-lower">Contains lowercase letter</li>
+      <li id="criteria-number">Contains number</li>
+      <li id="criteria-special">Contains special character</li>
+    </ul>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
