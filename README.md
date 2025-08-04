@@ -28,7 +28,7 @@ A modern, mobile-friendly web app to analyze and visualize password strength in 
 
 1. **Download or clone the repo:**
     ```
-    git clone https://github.com/yourusername/password-strength-analyzer.git
+    git clone https://github.com/PranishBiswakarma/password-strength-analyzer.git
     ```
 2. **Open `index.html` in your web browser.**
 
